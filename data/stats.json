@@ -3,302 +3,137 @@
     "competicao": "Campeonato Brasileiro Série A",
     "rodada": "Próximos jogos",
     "ligaMediaGols": 2.66,
-    "atualizadoEm": "08/12/2026 00:19 UTC",
+    "atualizadoEm": "15/12/2026 08:18 UTC",
     "jogos": []
   },
   "PL": {
     "competicao": "Premier League",
     "rodada": "Próximos jogos",
-    "ligaMediaGols": 2.75,
-    "atualizadoEm": "08/12/2026 00:19 UTC",
+    "ligaMediaGols": 2.8,
+    "atualizadoEm": "15/12/2026 08:18 UTC",
     "jogos": [
       {
-        "id": "ipswich-town-fc-vs-newcastle-united-fc",
+        "id": "brentford-fc-vs-newcastle-united-fc",
         "timeA": {
-          "nome": "Ipswich Town FC",
-          "mediaGolsMarcadosCasa": 1.33,
-          "mediaGolsSofridosCasa": 1.5,
+          "nome": "Brentford FC",
+          "mediaGolsMarcadosCasa": 2.0,
+          "mediaGolsSofridosCasa": 0.62,
           "ultimos5": [
-            "D",
+            "E",
             "E",
             "D",
-            "D",
-            "D"
+            "V",
+            "V"
           ],
           "posicaoTabela": 0,
-          "jogosEmCasa": 6
+          "jogosEmCasa": 8
         },
         "timeB": {
           "nome": "Newcastle United FC",
-          "mediaGolsMarcadosFora": 1.33,
-          "mediaGolsSofridosFora": 1.5,
+          "mediaGolsMarcadosFora": 1.57,
+          "mediaGolsSofridosFora": 1.29,
           "ultimos5": [
-            "D",
             "D",
             "V",
             "E",
+            "V",
             "V"
           ],
           "posicaoTabela": 0,
-          "jogosForaDeCasa": 6
+          "jogosForaDeCasa": 7
         },
-        "dataJogo": "12/12 15:00",
+        "dataJogo": "19/12 12:30",
         "contexto": ""
       },
       {
-        "id": "liverpool-fc-vs-leeds-united-fc",
+        "id": "leeds-united-fc-vs-fulham-fc",
         "timeA": {
-          "nome": "Liverpool FC",
-          "mediaGolsMarcadosCasa": 1.43,
-          "mediaGolsSofridosCasa": 1.0,
+          "nome": "Leeds United FC",
+          "mediaGolsMarcadosCasa": 1.71,
+          "mediaGolsSofridosCasa": 0.57,
           "ultimos5": [
-            "V",
-            "V",
-            "V",
             "E",
-            "D"
+            "D",
+            "V",
+            "D",
+            "E"
           ],
           "posicaoTabela": 0,
           "jogosEmCasa": 7
         },
         "timeB": {
-          "nome": "Leeds United FC",
-          "mediaGolsMarcadosFora": 1.0,
+          "nome": "Fulham FC",
+          "mediaGolsMarcadosFora": 0.88,
+          "mediaGolsSofridosFora": 1.0,
+          "ultimos5": [
+            "V",
+            "E",
+            "E",
+            "E",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 8
+        },
+        "dataJogo": "19/12 15:00",
+        "contexto": ""
+      },
+      {
+        "id": "manchester-city-fc-vs-hull-city-afc",
+        "timeA": {
+          "nome": "Manchester City FC",
+          "mediaGolsMarcadosCasa": 2.12,
+          "mediaGolsSofridosCasa": 1.38,
+          "ultimos5": [
+            "V",
+            "D",
+            "D",
+            "E",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 8
+        },
+        "timeB": {
+          "nome": "Hull City AFC",
+          "mediaGolsMarcadosFora": 1.29,
           "mediaGolsSofridosFora": 1.14,
           "ultimos5": [
             "D",
-            "E",
+            "D",
             "D",
             "V",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 7
-        },
-        "dataJogo": "12/12 15:00",
-        "contexto": ""
-      },
-      {
-        "id": "fulham-fc-vs-brentford-fc",
-        "timeA": {
-          "nome": "Fulham FC",
-          "mediaGolsMarcadosCasa": 1.33,
-          "mediaGolsSofridosCasa": 1.67,
-          "ultimos5": [
-            "V",
-            "E",
-            "E",
-            "E",
-            "E"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 6
-        },
-        "timeB": {
-          "nome": "Brentford FC",
-          "mediaGolsMarcadosFora": 1.67,
-          "mediaGolsSofridosFora": 1.33,
-          "ultimos5": [
-            "E",
-            "E",
-            "E",
-            "D",
             "V"
           ],
           "posicaoTabela": 0,
-          "jogosForaDeCasa": 6
-        },
-        "dataJogo": "12/12 15:00",
-        "contexto": ""
-      },
-      {
-        "id": "manchester-city-fc-vs-chelsea-fc",
-        "timeA": {
-          "nome": "Manchester City FC",
-          "mediaGolsMarcadosCasa": 2.0,
-          "mediaGolsSofridosCasa": 1.14,
-          "ultimos5": [
-            "V",
-            "D",
-            "D",
-            "E",
-            "E"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 7
-        },
-        "timeB": {
-          "nome": "Chelsea FC",
-          "mediaGolsMarcadosFora": 1.33,
-          "mediaGolsSofridosFora": 1.83,
-          "ultimos5": [
-            "D",
-            "D",
-            "V",
-            "D",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 6
-        },
-        "dataJogo": "12/12 17:30",
-        "contexto": ""
-      },
-      {
-        "id": "sunderland-afc-vs-nottingham-forest-fc",
-        "timeA": {
-          "nome": "Sunderland AFC",
-          "mediaGolsMarcadosCasa": 0.33,
-          "mediaGolsSofridosCasa": 1.0,
-          "ultimos5": [
-            "D",
-            "D",
-            "E",
-            "D",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 6
-        },
-        "timeB": {
-          "nome": "Nottingham Forest FC",
-          "mediaGolsMarcadosFora": 1.0,
-          "mediaGolsSofridosFora": 1.71,
-          "ultimos5": [
-            "D",
-            "E",
-            "D",
-            "D",
-            "E"
-          ],
-          "posicaoTabela": 0,
           "jogosForaDeCasa": 7
         },
-        "dataJogo": "13/12 14:00",
+        "dataJogo": "19/12 15:00",
         "contexto": ""
       },
       {
-        "id": "brighton-&-hove-albion-fc-vs-everton-fc",
+        "id": "afc-bournemouth-vs-coventry-city-fc",
         "timeA": {
-          "nome": "Brighton & Hove Albion FC",
-          "mediaGolsMarcadosCasa": 2.5,
-          "mediaGolsSofridosCasa": 0.33,
-          "ultimos5": [
-            "D",
-            "V",
-            "D",
-            "E",
-            "E"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 6
-        },
-        "timeB": {
-          "nome": "Everton FC",
-          "mediaGolsMarcadosFora": 0.71,
-          "mediaGolsSofridosFora": 1.57,
-          "ultimos5": [
-            "E",
-            "D",
-            "V",
-            "D",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 7
-        },
-        "dataJogo": "13/12 14:00",
-        "contexto": ""
-      },
-      {
-        "id": "arsenal-fc-vs-afc-bournemouth",
-        "timeA": {
-          "nome": "Arsenal FC",
-          "mediaGolsMarcadosCasa": 2.0,
-          "mediaGolsSofridosCasa": 0.67,
-          "ultimos5": [
-            "V",
-            "V",
-            "E",
-            "E",
-            "E"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 6
-        },
-        "timeB": {
           "nome": "AFC Bournemouth",
-          "mediaGolsMarcadosFora": 1.83,
-          "mediaGolsSofridosFora": 1.83,
+          "mediaGolsMarcadosCasa": 1.12,
+          "mediaGolsSofridosCasa": 0.75,
           "ultimos5": [
-            "E",
             "D",
             "V",
             "V",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 6
-        },
-        "dataJogo": "13/12 14:00",
-        "contexto": ""
-      },
-      {
-        "id": "coventry-city-fc-vs-aston-villa-fc",
-        "timeA": {
-          "nome": "Coventry City FC",
-          "mediaGolsMarcadosCasa": 1.71,
-          "mediaGolsSofridosCasa": 1.57,
-          "ultimos5": [
             "V",
-            "D",
-            "D",
-            "D",
             "D"
           ],
           "posicaoTabela": 0,
-          "jogosEmCasa": 7
+          "jogosEmCasa": 8
         },
         "timeB": {
-          "nome": "Aston Villa FC",
-          "mediaGolsMarcadosFora": 1.67,
-          "mediaGolsSofridosFora": 2.0,
+          "nome": "Coventry City FC",
+          "mediaGolsMarcadosFora": 0.57,
+          "mediaGolsSofridosFora": 2.29,
           "ultimos5": [
-            "E",
             "V",
-            "V",
-            "E",
-            "E"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 6
-        },
-        "dataJogo": "13/12 16:30",
-        "contexto": ""
-      },
-      {
-        "id": "crystal-palace-fc-vs-manchester-united-fc",
-        "timeA": {
-          "nome": "Crystal Palace FC",
-          "mediaGolsMarcadosCasa": 1.5,
-          "mediaGolsSofridosCasa": 2.67,
-          "ultimos5": [
             "D",
-            "D",
-            "D",
-            "D",
-            "E"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 6
-        },
-        "timeB": {
-          "nome": "Manchester United FC",
-          "mediaGolsMarcadosFora": 0.71,
-          "mediaGolsSofridosFora": 2.0,
-          "ultimos5": [
-            "E",
-            "E",
             "D",
             "D",
             "D"
@@ -306,24 +141,24 @@
           "posicaoTabela": 0,
           "jogosForaDeCasa": 7
         },
-        "dataJogo": "13/12 19:00",
+        "dataJogo": "19/12 15:00",
         "contexto": ""
       },
       {
-        "id": "hull-city-afc-vs-tottenham-hotspur-fc",
+        "id": "liverpool-fc-vs-tottenham-hotspur-fc",
         "timeA": {
-          "nome": "Hull City AFC",
-          "mediaGolsMarcadosCasa": 1.43,
-          "mediaGolsSofridosCasa": 0.86,
+          "nome": "Liverpool FC",
+          "mediaGolsMarcadosCasa": 1.25,
+          "mediaGolsSofridosCasa": 0.88,
           "ultimos5": [
-            "D",
-            "D",
-            "D",
             "V",
-            "V"
+            "V",
+            "V",
+            "E",
+            "D"
           ],
           "posicaoTabela": 0,
-          "jogosEmCasa": 7
+          "jogosEmCasa": 8
         },
         "timeB": {
           "nome": "Tottenham Hotspur FC",
@@ -339,7 +174,172 @@
           "posicaoTabela": 0,
           "jogosForaDeCasa": 6
         },
-        "dataJogo": "14/12 20:00",
+        "dataJogo": "19/12 17:30",
+        "contexto": ""
+      },
+      {
+        "id": "brighton-&-hove-albion-fc-vs-ipswich-town-fc",
+        "timeA": {
+          "nome": "Brighton & Hove Albion FC",
+          "mediaGolsMarcadosCasa": 2.43,
+          "mediaGolsSofridosCasa": 0.43,
+          "ultimos5": [
+            "D",
+            "V",
+            "D",
+            "E",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 7
+        },
+        "timeB": {
+          "nome": "Ipswich Town FC",
+          "mediaGolsMarcadosFora": 1.25,
+          "mediaGolsSofridosFora": 2.38,
+          "ultimos5": [
+            "D",
+            "E",
+            "D",
+            "D",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 8
+        },
+        "dataJogo": "20/12 14:00",
+        "contexto": ""
+      },
+      {
+        "id": "nottingham-forest-fc-vs-everton-fc",
+        "timeA": {
+          "nome": "Nottingham Forest FC",
+          "mediaGolsMarcadosCasa": 0.86,
+          "mediaGolsSofridosCasa": 0.86,
+          "ultimos5": [
+            "E",
+            "D",
+            "D",
+            "E",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 7
+        },
+        "timeB": {
+          "nome": "Everton FC",
+          "mediaGolsMarcadosFora": 0.75,
+          "mediaGolsSofridosFora": 1.62,
+          "ultimos5": [
+            "D",
+            "V",
+            "D",
+            "D",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 8
+        },
+        "dataJogo": "20/12 14:00",
+        "contexto": ""
+      },
+      {
+        "id": "sunderland-afc-vs-crystal-palace-fc",
+        "timeA": {
+          "nome": "Sunderland AFC",
+          "mediaGolsMarcadosCasa": 0.57,
+          "mediaGolsSofridosCasa": 1.14,
+          "ultimos5": [
+            "D",
+            "D",
+            "E",
+            "D",
+            "V"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 7
+        },
+        "timeB": {
+          "nome": "Crystal Palace FC",
+          "mediaGolsMarcadosFora": 1.12,
+          "mediaGolsSofridosFora": 2.38,
+          "ultimos5": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 8
+        },
+        "dataJogo": "20/12 14:00",
+        "contexto": ""
+      },
+      {
+        "id": "arsenal-fc-vs-manchester-united-fc",
+        "timeA": {
+          "nome": "Arsenal FC",
+          "mediaGolsMarcadosCasa": 2.29,
+          "mediaGolsSofridosCasa": 0.71,
+          "ultimos5": [
+            "V",
+            "V",
+            "E",
+            "E",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 7
+        },
+        "timeB": {
+          "nome": "Manchester United FC",
+          "mediaGolsMarcadosFora": 0.75,
+          "mediaGolsSofridosFora": 2.0,
+          "ultimos5": [
+            "E",
+            "D",
+            "D",
+            "D",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 8
+        },
+        "dataJogo": "20/12 16:30",
+        "contexto": ""
+      },
+      {
+        "id": "chelsea-fc-vs-aston-villa-fc",
+        "timeA": {
+          "nome": "Chelsea FC",
+          "mediaGolsMarcadosCasa": 2.38,
+          "mediaGolsSofridosCasa": 1.62,
+          "ultimos5": [
+            "D",
+            "V",
+            "D",
+            "D",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 8
+        },
+        "timeB": {
+          "nome": "Aston Villa FC",
+          "mediaGolsMarcadosFora": 2.29,
+          "mediaGolsSofridosFora": 1.71,
+          "ultimos5": [
+            "V",
+            "V",
+            "E",
+            "E",
+            "V"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 7
+        },
+        "dataJogo": "21/12 20:00",
         "contexto": ""
       }
     ]
@@ -347,306 +347,9 @@
   "BL1": {
     "competicao": "Bundesliga",
     "rodada": "Próximos jogos",
-    "ligaMediaGols": 3.43,
-    "atualizadoEm": "08/12/2026 00:19 UTC",
+    "ligaMediaGols": 3.5,
+    "atualizadoEm": "15/12/2026 08:18 UTC",
     "jogos": [
-      {
-        "id": "hamburger-sv-vs-fc-schalke-04",
-        "timeA": {
-          "nome": "Hamburger SV",
-          "mediaGolsMarcadosCasa": 1.2,
-          "mediaGolsSofridosCasa": 1.4,
-          "ultimos5": [
-            "V",
-            "D",
-            "D",
-            "D",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 5
-        },
-        "timeB": {
-          "nome": "FC Schalke 04",
-          "mediaGolsMarcadosFora": 1.0,
-          "mediaGolsSofridosFora": 2.67,
-          "ultimos5": [
-            "V",
-            "D",
-            "E",
-            "D",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 6
-        },
-        "dataJogo": "11/12 19:30",
-        "contexto": ""
-      },
-      {
-        "id": "sc-paderborn-07-vs-sv-07-elversberg",
-        "timeA": {
-          "nome": "SC Paderborn 07",
-          "mediaGolsMarcadosCasa": 2.33,
-          "mediaGolsSofridosCasa": 1.17,
-          "ultimos5": [
-            "D",
-            "E",
-            "E",
-            "D",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 6
-        },
-        "timeB": {
-          "nome": "SV 07 Elversberg",
-          "mediaGolsMarcadosFora": 0.83,
-          "mediaGolsSofridosFora": 2.5,
-          "ultimos5": [
-            "E",
-            "D",
-            "D",
-            "D",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 6
-        },
-        "dataJogo": "12/12 14:30",
-        "contexto": ""
-      },
-      {
-        "id": "vfb-stuttgart-vs-1.-fc-union-berlin",
-        "timeA": {
-          "nome": "VfB Stuttgart",
-          "mediaGolsMarcadosCasa": 1.8,
-          "mediaGolsSofridosCasa": 1.4,
-          "ultimos5": [
-            "V",
-            "D",
-            "V",
-            "E",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 5
-        },
-        "timeB": {
-          "nome": "1. FC Union Berlin",
-          "mediaGolsMarcadosFora": 0.4,
-          "mediaGolsSofridosFora": 3.2,
-          "ultimos5": [
-            "D",
-            "D",
-            "E",
-            "D",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 5
-        },
-        "dataJogo": "12/12 14:30",
-        "contexto": ""
-      },
-      {
-        "id": "borussia-dortmund-vs-fc-augsburg",
-        "timeA": {
-          "nome": "Borussia Dortmund",
-          "mediaGolsMarcadosCasa": 1.83,
-          "mediaGolsSofridosCasa": 0.83,
-          "ultimos5": [
-            "V",
-            "E",
-            "E",
-            "V",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 6
-        },
-        "timeB": {
-          "nome": "FC Augsburg",
-          "mediaGolsMarcadosFora": 3.0,
-          "mediaGolsSofridosFora": 2.6,
-          "ultimos5": [
-            "V",
-            "D",
-            "D",
-            "D",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 5
-        },
-        "dataJogo": "12/12 14:30",
-        "contexto": ""
-      },
-      {
-        "id": "1.-fc-köln-vs-rb-leipzig",
-        "timeA": {
-          "nome": "1. FC Köln",
-          "mediaGolsMarcadosCasa": 2.0,
-          "mediaGolsSofridosCasa": 1.0,
-          "ultimos5": [
-            "D",
-            "D",
-            "E",
-            "E",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 6
-        },
-        "timeB": {
-          "nome": "RB Leipzig",
-          "mediaGolsMarcadosFora": 1.83,
-          "mediaGolsSofridosFora": 2.33,
-          "ultimos5": [
-            "D",
-            "D",
-            "V",
-            "V",
-            "E"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 6
-        },
-        "dataJogo": "12/12 14:30",
-        "contexto": ""
-      },
-      {
-        "id": "borussia-mönchengladbach-vs-eintracht-frankfurt",
-        "timeA": {
-          "nome": "Borussia Mönchengladbach",
-          "mediaGolsMarcadosCasa": 1.4,
-          "mediaGolsSofridosCasa": 2.2,
-          "ultimos5": [
-            "D",
-            "V",
-            "D",
-            "E",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 5
-        },
-        "timeB": {
-          "nome": "Eintracht Frankfurt",
-          "mediaGolsMarcadosFora": 1.67,
-          "mediaGolsSofridosFora": 2.5,
-          "ultimos5": [
-            "V",
-            "D",
-            "D",
-            "E",
-            "E"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 6
-        },
-        "dataJogo": "12/12 17:30",
-        "contexto": ""
-      },
-      {
-        "id": "1.-fsv-mainz-05-vs-sc-freiburg",
-        "timeA": {
-          "nome": "1. FSV Mainz 05",
-          "mediaGolsMarcadosCasa": 1.5,
-          "mediaGolsSofridosCasa": 2.17,
-          "ultimos5": [
-            "V",
-            "V",
-            "D",
-            "D",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 6
-        },
-        "timeB": {
-          "nome": "SC Freiburg",
-          "mediaGolsMarcadosFora": 1.4,
-          "mediaGolsSofridosFora": 1.0,
-          "ultimos5": [
-            "V",
-            "E",
-            "D",
-            "V",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 5
-        },
-        "dataJogo": "13/12 14:30",
-        "contexto": ""
-      },
-      {
-        "id": "tsg-1899-hoffenheim-vs-fc-bayern-münchen",
-        "timeA": {
-          "nome": "TSG 1899 Hoffenheim",
-          "mediaGolsMarcadosCasa": 1.83,
-          "mediaGolsSofridosCasa": 2.0,
-          "ultimos5": [
-            "D",
-            "V",
-            "D",
-            "D",
-            "E"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 6
-        },
-        "timeB": {
-          "nome": "FC Bayern München",
-          "mediaGolsMarcadosFora": 1.5,
-          "mediaGolsSofridosFora": 0.83,
-          "ultimos5": [
-            "V",
-            "E",
-            "V",
-            "V",
-            "E"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 6
-        },
-        "dataJogo": "13/12 16:30",
-        "contexto": ""
-      },
-      {
-        "id": "sv-werder-bremen-vs-bayer-04-leverkusen",
-        "timeA": {
-          "nome": "SV Werder Bremen",
-          "mediaGolsMarcadosCasa": 2.83,
-          "mediaGolsSofridosCasa": 1.33,
-          "ultimos5": [
-            "E",
-            "E",
-            "V",
-            "D",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 6
-        },
-        "timeB": {
-          "nome": "Bayer 04 Leverkusen",
-          "mediaGolsMarcadosFora": 2.0,
-          "mediaGolsSofridosFora": 2.17,
-          "ultimos5": [
-            "E",
-            "V",
-            "D",
-            "V",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 6
-        },
-        "dataJogo": "13/12 18:30",
-        "contexto": ""
-      },
       {
         "id": "fc-bayern-münchen-vs-sv-werder-bremen",
         "timeA": {
@@ -654,11 +357,11 @@
           "mediaGolsMarcadosCasa": 3.67,
           "mediaGolsSofridosCasa": 0.83,
           "ultimos5": [
-            "V",
             "E",
             "V",
             "V",
-            "E"
+            "E",
+            "D"
           ],
           "posicaoTabela": 0,
           "jogosEmCasa": 6
@@ -679,343 +382,607 @@
         },
         "dataJogo": "18/12 19:30",
         "contexto": ""
+      },
+      {
+        "id": "sv-07-elversberg-vs-hamburger-sv",
+        "timeA": {
+          "nome": "SV 07 Elversberg",
+          "mediaGolsMarcadosCasa": 2.83,
+          "mediaGolsSofridosCasa": 1.83,
+          "ultimos5": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "V"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 6
+        },
+        "timeB": {
+          "nome": "Hamburger SV",
+          "mediaGolsMarcadosFora": 0.86,
+          "mediaGolsSofridosFora": 2.57,
+          "ultimos5": [
+            "V",
+            "D",
+            "D",
+            "D",
+            "V"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 7
+        },
+        "dataJogo": "19/12 14:30",
+        "contexto": ""
+      },
+      {
+        "id": "bayer-04-leverkusen-vs-eintracht-frankfurt",
+        "timeA": {
+          "nome": "Bayer 04 Leverkusen",
+          "mediaGolsMarcadosCasa": 2.83,
+          "mediaGolsSofridosCasa": 1.0,
+          "ultimos5": [
+            "V",
+            "D",
+            "V",
+            "V",
+            "V"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 6
+        },
+        "timeB": {
+          "nome": "Eintracht Frankfurt",
+          "mediaGolsMarcadosFora": 1.71,
+          "mediaGolsSofridosFora": 2.43,
+          "ultimos5": [
+            "D",
+            "D",
+            "E",
+            "E",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 7
+        },
+        "dataJogo": "19/12 14:30",
+        "contexto": ""
+      },
+      {
+        "id": "1.-fsv-mainz-05-vs-1.-fc-köln",
+        "timeA": {
+          "nome": "1. FSV Mainz 05",
+          "mediaGolsMarcadosCasa": 1.43,
+          "mediaGolsSofridosCasa": 2.43,
+          "ultimos5": [
+            "V",
+            "V",
+            "D",
+            "D",
+            "V"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 7
+        },
+        "timeB": {
+          "nome": "1. FC Köln",
+          "mediaGolsMarcadosFora": 0.67,
+          "mediaGolsSofridosFora": 1.83,
+          "ultimos5": [
+            "D",
+            "D",
+            "E",
+            "E",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 6
+        },
+        "dataJogo": "19/12 14:30",
+        "contexto": ""
+      },
+      {
+        "id": "fc-augsburg-vs-sc-paderborn-07",
+        "timeA": {
+          "nome": "FC Augsburg",
+          "mediaGolsMarcadosCasa": 2.0,
+          "mediaGolsSofridosCasa": 1.14,
+          "ultimos5": [
+            "D",
+            "D",
+            "D",
+            "V",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 7
+        },
+        "timeB": {
+          "nome": "SC Paderborn 07",
+          "mediaGolsMarcadosFora": 0.33,
+          "mediaGolsSofridosFora": 1.67,
+          "ultimos5": [
+            "D",
+            "E",
+            "E",
+            "D",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 6
+        },
+        "dataJogo": "19/12 14:30",
+        "contexto": ""
+      },
+      {
+        "id": "rb-leipzig-vs-borussia-dortmund",
+        "timeA": {
+          "nome": "RB Leipzig",
+          "mediaGolsMarcadosCasa": 4.0,
+          "mediaGolsSofridosCasa": 0.83,
+          "ultimos5": [
+            "D",
+            "V",
+            "V",
+            "E",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 6
+        },
+        "timeB": {
+          "nome": "Borussia Dortmund",
+          "mediaGolsMarcadosFora": 1.33,
+          "mediaGolsSofridosFora": 0.67,
+          "ultimos5": [
+            "V",
+            "E",
+            "E",
+            "V",
+            "V"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 6
+        },
+        "dataJogo": "19/12 17:30",
+        "contexto": ""
+      },
+      {
+        "id": "sc-freiburg-vs-vfb-stuttgart",
+        "timeA": {
+          "nome": "SC Freiburg",
+          "mediaGolsMarcadosCasa": 2.43,
+          "mediaGolsSofridosCasa": 1.14,
+          "ultimos5": [
+            "E",
+            "D",
+            "V",
+            "V",
+            "V"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 7
+        },
+        "timeB": {
+          "nome": "VfB Stuttgart",
+          "mediaGolsMarcadosFora": 1.43,
+          "mediaGolsSofridosFora": 2.14,
+          "ultimos5": [
+            "V",
+            "D",
+            "V",
+            "E",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 7
+        },
+        "dataJogo": "20/12 14:30",
+        "contexto": ""
+      },
+      {
+        "id": "1.-fc-union-berlin-vs-tsg-1899-hoffenheim",
+        "timeA": {
+          "nome": "1. FC Union Berlin",
+          "mediaGolsMarcadosCasa": 1.14,
+          "mediaGolsSofridosCasa": 2.0,
+          "ultimos5": [
+            "D",
+            "E",
+            "D",
+            "D",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 7
+        },
+        "timeB": {
+          "nome": "TSG 1899 Hoffenheim",
+          "mediaGolsMarcadosFora": 1.0,
+          "mediaGolsSofridosFora": 1.83,
+          "ultimos5": [
+            "D",
+            "V",
+            "D",
+            "D",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 6
+        },
+        "dataJogo": "20/12 16:30",
+        "contexto": ""
+      },
+      {
+        "id": "fc-schalke-04-vs-borussia-mönchengladbach",
+        "timeA": {
+          "nome": "FC Schalke 04",
+          "mediaGolsMarcadosCasa": 0.0,
+          "mediaGolsSofridosCasa": 0.67,
+          "ultimos5": [
+            "D",
+            "E",
+            "D",
+            "D",
+            "V"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 6
+        },
+        "timeB": {
+          "nome": "Borussia Mönchengladbach",
+          "mediaGolsMarcadosFora": 1.29,
+          "mediaGolsSofridosFora": 3.0,
+          "ultimos5": [
+            "D",
+            "V",
+            "D",
+            "E",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 7
+        },
+        "dataJogo": "20/12 18:30",
+        "contexto": ""
       }
     ]
   },
   "SA": {
     "competicao": "Serie A",
     "rodada": "Próximos jogos",
-    "ligaMediaGols": 3.09,
-    "atualizadoEm": "08/12/2026 00:19 UTC",
+    "ligaMediaGols": 3.07,
+    "atualizadoEm": "15/12/2026 08:18 UTC",
     "jogos": [
       {
-        "id": "udinese-calcio-vs-frosinone-calcio",
+        "id": "frosinone-calcio-vs-ss-lazio",
         "timeA": {
-          "nome": "Udinese Calcio",
-          "mediaGolsMarcadosCasa": 0.71,
+          "nome": "Frosinone Calcio",
+          "mediaGolsMarcadosCasa": 2.88,
+          "mediaGolsSofridosCasa": 1.25,
+          "ultimos5": [
+            "D",
+            "E",
+            "D",
+            "D",
+            "V"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 8
+        },
+        "timeB": {
+          "nome": "SS Lazio",
+          "mediaGolsMarcadosFora": 2.43,
+          "mediaGolsSofridosFora": 0.71,
+          "ultimos5": [
+            "V",
+            "V",
+            "V",
+            "E",
+            "V"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 7
+        },
+        "dataJogo": "18/12 17:30",
+        "contexto": ""
+      },
+      {
+        "id": "us-lecce-vs-fc-internazionale-milano",
+        "timeA": {
+          "nome": "US Lecce",
+          "mediaGolsMarcadosCasa": 0.86,
+          "mediaGolsSofridosCasa": 2.14,
+          "ultimos5": [
+            "V",
+            "D",
+            "E",
+            "D",
+            "V"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 7
+        },
+        "timeB": {
+          "nome": "FC Internazionale Milano",
+          "mediaGolsMarcadosFora": 2.43,
+          "mediaGolsSofridosFora": 2.0,
+          "ultimos5": [
+            "V",
+            "V",
+            "D",
+            "E",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 7
+        },
+        "dataJogo": "18/12 19:45",
+        "contexto": ""
+      },
+      {
+        "id": "us-sassuolo-calcio-vs-parma-calcio-1913",
+        "timeA": {
+          "nome": "US Sassuolo Calcio",
+          "mediaGolsMarcadosCasa": 1.43,
+          "mediaGolsSofridosCasa": 2.29,
+          "ultimos5": [
+            "D",
+            "D",
+            "D",
+            "D",
+            "V"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 7
+        },
+        "timeB": {
+          "nome": "Parma Calcio 1913",
+          "mediaGolsMarcadosFora": 0.71,
+          "mediaGolsSofridosFora": 1.86,
+          "ultimos5": [
+            "D",
+            "D",
+            "V",
+            "D",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 7
+        },
+        "dataJogo": "19/12 14:00",
+        "contexto": ""
+      },
+      {
+        "id": "ac-milan-vs-como-1907",
+        "timeA": {
+          "nome": "AC Milan",
+          "mediaGolsMarcadosCasa": 2.71,
+          "mediaGolsSofridosCasa": 1.14,
+          "ultimos5": [
+            "E",
+            "V",
+            "V",
+            "V",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 7
+        },
+        "timeB": {
+          "nome": "Como 1907",
+          "mediaGolsMarcadosFora": 1.62,
+          "mediaGolsSofridosFora": 1.38,
+          "ultimos5": [
+            "D",
+            "V",
+            "V",
+            "D",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 8
+        },
+        "dataJogo": "19/12 17:00",
+        "contexto": ""
+      },
+      {
+        "id": "as-roma-vs-juventus-fc",
+        "timeA": {
+          "nome": "AS Roma",
+          "mediaGolsMarcadosCasa": 3.0,
+          "mediaGolsSofridosCasa": 0.71,
+          "ultimos5": [
+            "E",
+            "V",
+            "V",
+            "D",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 7
+        },
+        "timeB": {
+          "nome": "Juventus FC",
+          "mediaGolsMarcadosFora": 1.14,
+          "mediaGolsSofridosFora": 1.57,
+          "ultimos5": [
+            "E",
+            "V",
+            "D",
+            "E",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 7
+        },
+        "dataJogo": "19/12 19:45",
+        "contexto": ""
+      },
+      {
+        "id": "acf-fiorentina-vs-bologna-fc-1909",
+        "timeA": {
+          "nome": "ACF Fiorentina",
+          "mediaGolsMarcadosCasa": 1.43,
           "mediaGolsSofridosCasa": 2.0,
           "ultimos5": [
             "D",
-            "E",
+            "V",
             "D",
-            "E",
+            "D",
             "D"
           ],
           "posicaoTabela": 0,
           "jogosEmCasa": 7
-        },
-        "timeB": {
-          "nome": "Frosinone Calcio",
-          "mediaGolsMarcadosFora": 1.5,
-          "mediaGolsSofridosFora": 2.33,
-          "ultimos5": [
-            "E",
-            "D",
-            "E",
-            "D",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 6
-        },
-        "dataJogo": "11/12 19:45",
-        "contexto": ""
-      },
-      {
-        "id": "cagliari-calcio-vs-venezia-fc",
-        "timeA": {
-          "nome": "Cagliari Calcio",
-          "mediaGolsMarcadosCasa": 0.5,
-          "mediaGolsSofridosCasa": 0.83,
-          "ultimos5": [
-            "D",
-            "D",
-            "D",
-            "D",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 6
-        },
-        "timeB": {
-          "nome": "Venezia FC",
-          "mediaGolsMarcadosFora": 0.5,
-          "mediaGolsSofridosFora": 2.33,
-          "ultimos5": [
-            "D",
-            "D",
-            "D",
-            "D",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 6
-        },
-        "dataJogo": "12/12 14:00",
-        "contexto": ""
-      },
-      {
-        "id": "us-lecce-vs-us-sassuolo-calcio",
-        "timeA": {
-          "nome": "US Lecce",
-          "mediaGolsMarcadosCasa": 1.0,
-          "mediaGolsSofridosCasa": 2.33,
-          "ultimos5": [
-            "V",
-            "D",
-            "E",
-            "D",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 6
-        },
-        "timeB": {
-          "nome": "US Sassuolo Calcio",
-          "mediaGolsMarcadosFora": 1.0,
-          "mediaGolsSofridosFora": 2.43,
-          "ultimos5": [
-            "D",
-            "D",
-            "D",
-            "D",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 7
-        },
-        "dataJogo": "12/12 17:00",
-        "contexto": ""
-      },
-      {
-        "id": "como-1907-vs-bologna-fc-1909",
-        "timeA": {
-          "nome": "Como 1907",
-          "mediaGolsMarcadosCasa": 1.67,
-          "mediaGolsSofridosCasa": 0.17,
-          "ultimos5": [
-            "D",
-            "V",
-            "V",
-            "D",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 6
         },
         "timeB": {
           "nome": "Bologna FC 1909",
-          "mediaGolsMarcadosFora": 1.43,
-          "mediaGolsSofridosFora": 0.86,
-          "ultimos5": [
-            "V",
-            "V",
-            "V",
-            "V",
-            "E"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 7
-        },
-        "dataJogo": "12/12 19:45",
-        "contexto": ""
-      },
-      {
-        "id": "ss-lazio-vs-as-roma",
-        "timeA": {
-          "nome": "SS Lazio",
-          "mediaGolsMarcadosCasa": 2.14,
-          "mediaGolsSofridosCasa": 1.0,
-          "ultimos5": [
-            "V",
-            "V",
-            "V",
-            "E",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 7
-        },
-        "timeB": {
-          "nome": "AS Roma",
-          "mediaGolsMarcadosFora": 2.71,
+          "mediaGolsMarcadosFora": 1.38,
           "mediaGolsSofridosFora": 1.0,
           "ultimos5": [
-            "E",
-            "E",
             "V",
             "V",
+            "V",
+            "E",
             "D"
           ],
           "posicaoTabela": 0,
-          "jogosForaDeCasa": 7
+          "jogosForaDeCasa": 8
         },
-        "dataJogo": "13/12 11:30",
+        "dataJogo": "20/12 11:30",
         "contexto": ""
       },
       {
-        "id": "fc-internazionale-milano-vs-torino-fc",
+        "id": "torino-fc-vs-cagliari-calcio",
         "timeA": {
-          "nome": "FC Internazionale Milano",
-          "mediaGolsMarcadosCasa": 3.29,
-          "mediaGolsSofridosCasa": 1.0,
-          "ultimos5": [
-            "V",
-            "V",
-            "D",
-            "E",
-            "E"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 7
-        },
-        "timeB": {
           "nome": "Torino FC",
-          "mediaGolsMarcadosFora": 1.29,
-          "mediaGolsSofridosFora": 1.29,
-          "ultimos5": [
-            "E",
-            "V",
-            "D",
-            "D",
-            "E"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 7
-        },
-        "dataJogo": "13/12 14:00",
-        "contexto": ""
-      },
-      {
-        "id": "parma-calcio-1913-vs-acf-fiorentina",
-        "timeA": {
-          "nome": "Parma Calcio 1913",
-          "mediaGolsMarcadosCasa": 0.71,
+          "mediaGolsMarcadosCasa": 1.29,
           "mediaGolsSofridosCasa": 1.86,
           "ultimos5": [
-            "D",
-            "D",
             "V",
             "D",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 7
-        },
-        "timeB": {
-          "nome": "ACF Fiorentina",
-          "mediaGolsMarcadosFora": 1.43,
-          "mediaGolsSofridosFora": 2.29,
-          "ultimos5": [
             "D",
-            "D",
-            "V",
-            "D",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 7
-        },
-        "dataJogo": "13/12 17:00",
-        "contexto": ""
-      },
-      {
-        "id": "ssc-napoli-vs-ac-milan",
-        "timeA": {
-          "nome": "SSC Napoli",
-          "mediaGolsMarcadosCasa": 1.43,
-          "mediaGolsSofridosCasa": 1.0,
-          "ultimos5": [
             "E",
-            "D",
-            "V",
-            "D",
             "E"
           ],
           "posicaoTabela": 0,
           "jogosEmCasa": 7
         },
         "timeB": {
-          "nome": "AC Milan",
-          "mediaGolsMarcadosFora": 1.57,
-          "mediaGolsSofridosFora": 0.86,
+          "nome": "Cagliari Calcio",
+          "mediaGolsMarcadosFora": 1.0,
+          "mediaGolsSofridosFora": 2.0,
           "ultimos5": [
-            "E",
-            "E",
-            "V",
-            "V",
-            "V"
+            "D",
+            "D",
+            "D",
+            "D",
+            "D"
           ],
           "posicaoTabela": 0,
-          "jogosForaDeCasa": 7
+          "jogosForaDeCasa": 8
         },
-        "dataJogo": "13/12 19:45",
+        "dataJogo": "20/12 14:00",
         "contexto": ""
       },
       {
-        "id": "atalanta-bc-vs-genoa-cfc",
+        "id": "venezia-fc-vs-ac-monza",
         "timeA": {
-          "nome": "Atalanta BC",
-          "mediaGolsMarcadosCasa": 2.14,
-          "mediaGolsSofridosCasa": 2.14,
+          "nome": "Venezia FC",
+          "mediaGolsMarcadosCasa": 0.88,
+          "mediaGolsSofridosCasa": 1.5,
           "ultimos5": [
             "D",
-            "E",
-            "V",
-            "V",
+            "D",
+            "D",
+            "D",
             "E"
           ],
           "posicaoTabela": 0,
-          "jogosEmCasa": 7
-        },
-        "timeB": {
-          "nome": "Genoa CFC",
-          "mediaGolsMarcadosFora": 0.83,
-          "mediaGolsSofridosFora": 1.67,
-          "ultimos5": [
-            "D",
-            "D",
-            "V",
-            "V",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 6
-        },
-        "dataJogo": "14/12 17:30",
-        "contexto": ""
-      },
-      {
-        "id": "juventus-fc-vs-ac-monza",
-        "timeA": {
-          "nome": "Juventus FC",
-          "mediaGolsMarcadosCasa": 2.14,
-          "mediaGolsSofridosCasa": 0.57,
-          "ultimos5": [
-            "E",
-            "V",
-            "D",
-            "E",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 7
+          "jogosEmCasa": 8
         },
         "timeB": {
           "nome": "AC Monza",
-          "mediaGolsMarcadosFora": 1.14,
-          "mediaGolsSofridosFora": 2.86,
+          "mediaGolsMarcadosFora": 1.25,
+          "mediaGolsSofridosFora": 2.62,
           "ultimos5": [
             "D",
             "D",
             "D",
             "D",
+            "V"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 8
+        },
+        "dataJogo": "20/12 14:00",
+        "contexto": ""
+      },
+      {
+        "id": "genoa-cfc-vs-udinese-calcio",
+        "timeA": {
+          "nome": "Genoa CFC",
+          "mediaGolsMarcadosCasa": 1.25,
+          "mediaGolsSofridosCasa": 1.5,
+          "ultimos5": [
+            "D",
+            "V",
+            "V",
+            "D",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 8
+        },
+        "timeB": {
+          "nome": "Udinese Calcio",
+          "mediaGolsMarcadosFora": 1.29,
+          "mediaGolsSofridosFora": 2.29,
+          "ultimos5": [
+            "D",
+            "E",
+            "D",
+            "E",
             "D"
           ],
           "posicaoTabela": 0,
           "jogosForaDeCasa": 7
         },
-        "dataJogo": "14/12 19:45",
+        "dataJogo": "20/12 17:00",
+        "contexto": ""
+      },
+      {
+        "id": "atalanta-bc-vs-ssc-napoli",
+        "timeA": {
+          "nome": "Atalanta BC",
+          "mediaGolsMarcadosCasa": 2.25,
+          "mediaGolsSofridosCasa": 1.88,
+          "ultimos5": [
+            "D",
+            "E",
+            "V",
+            "V",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 8
+        },
+        "timeB": {
+          "nome": "SSC Napoli",
+          "mediaGolsMarcadosFora": 1.29,
+          "mediaGolsSofridosFora": 1.14,
+          "ultimos5": [
+            "E",
+            "D",
+            "V",
+            "D",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 7
+        },
+        "dataJogo": "20/12 19:45",
         "contexto": ""
       }
     ]
@@ -1023,282 +990,183 @@
   "PD": {
     "competicao": "La Liga",
     "rodada": "Próximos jogos",
-    "ligaMediaGols": 3.01,
-    "atualizadoEm": "08/12/2026 00:19 UTC",
+    "ligaMediaGols": 3.06,
+    "atualizadoEm": "15/12/2026 08:18 UTC",
     "jogos": [
       {
-        "id": "rayo-vallecano-de-madrid-vs-athletic-club",
+        "id": "sevilla-fc-vs-real-racing-club-de-santander",
         "timeA": {
-          "nome": "Rayo Vallecano de Madrid",
-          "mediaGolsMarcadosCasa": 1.57,
-          "mediaGolsSofridosCasa": 1.29,
-          "ultimos5": [
-            "D",
-            "E",
-            "E",
-            "D",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 7
-        },
-        "timeB": {
-          "nome": "Athletic Club",
-          "mediaGolsMarcadosFora": 1.33,
-          "mediaGolsSofridosFora": 1.5,
-          "ultimos5": [
-            "V",
-            "E",
-            "D",
-            "E",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 6
-        },
-        "dataJogo": "09/12 19:00",
-        "contexto": ""
-      },
-      {
-        "id": "elche-cf-vs-sevilla-fc",
-        "timeA": {
-          "nome": "Elche CF",
-          "mediaGolsMarcadosCasa": 0.86,
-          "mediaGolsSofridosCasa": 2.43,
-          "ultimos5": [
-            "V",
-            "E",
-            "V",
-            "E",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 7
-        },
-        "timeB": {
           "nome": "Sevilla FC",
-          "mediaGolsMarcadosFora": 2.0,
-          "mediaGolsSofridosFora": 2.0,
-          "ultimos5": [
-            "V",
-            "E",
-            "D",
-            "D",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 7
-        },
-        "dataJogo": "11/12 20:00",
-        "contexto": ""
-      },
-      {
-        "id": "levante-ud-vs-deportivo-alavés",
-        "timeA": {
-          "nome": "Levante UD",
-          "mediaGolsMarcadosCasa": 2.14,
-          "mediaGolsSofridosCasa": 2.29,
-          "ultimos5": [
-            "D",
-            "E",
-            "D",
-            "E",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 7
-        },
-        "timeB": {
-          "nome": "Deportivo Alavés",
-          "mediaGolsMarcadosFora": 0.86,
-          "mediaGolsSofridosFora": 1.71,
+          "mediaGolsMarcadosCasa": 1.75,
+          "mediaGolsSofridosCasa": 1.12,
           "ultimos5": [
             "E",
             "D",
             "D",
-            "E",
-            "V"
+            "V",
+            "E"
           ],
           "posicaoTabela": 0,
-          "jogosForaDeCasa": 7
-        },
-        "dataJogo": "12/12 13:00",
-        "contexto": ""
-      },
-      {
-        "id": "villarreal-cf-vs-rayo-vallecano-de-madrid",
-        "timeA": {
-          "nome": "Villarreal CF",
-          "mediaGolsMarcadosCasa": 1.57,
-          "mediaGolsSofridosCasa": 1.14,
-          "ultimos5": [
-            "V",
-            "D",
-            "V",
-            "D",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 7
-        },
-        "timeB": {
-          "nome": "Rayo Vallecano de Madrid",
-          "mediaGolsMarcadosFora": 1.0,
-          "mediaGolsSofridosFora": 2.0,
-          "ultimos5": [
-            "D",
-            "E",
-            "E",
-            "D",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 7
-        },
-        "dataJogo": "12/12 15:15",
-        "contexto": ""
-      },
-      {
-        "id": "málaga-cf-vs-fc-barcelona",
-        "timeA": {
-          "nome": "Málaga CF",
-          "mediaGolsMarcadosCasa": 1.29,
-          "mediaGolsSofridosCasa": 2.29,
-          "ultimos5": [
-            "E",
-            "D",
-            "E",
-            "D",
-            "D"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 7
-        },
-        "timeB": {
-          "nome": "FC Barcelona",
-          "mediaGolsMarcadosFora": 4.14,
-          "mediaGolsSofridosFora": 1.0,
-          "ultimos5": [
-            "V",
-            "V",
-            "V",
-            "V",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 7
-        },
-        "dataJogo": "12/12 17:30",
-        "contexto": ""
-      },
-      {
-        "id": "real-betis-balompié-vs-real-racing-club-de-santander",
-        "timeA": {
-          "nome": "Real Betis Balompié",
-          "mediaGolsMarcadosCasa": 1.71,
-          "mediaGolsSofridosCasa": 1.29,
-          "ultimos5": [
-            "E",
-            "E",
-            "V",
-            "E",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 7
+          "jogosEmCasa": 8
         },
         "timeB": {
           "nome": "Real Racing Club de Santander",
-          "mediaGolsMarcadosFora": 1.29,
-          "mediaGolsSofridosFora": 2.86,
+          "mediaGolsMarcadosFora": 1.25,
+          "mediaGolsSofridosFora": 2.62,
+          "ultimos5": [
+            "D",
+            "D",
+            "V",
+            "V",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 8
+        },
+        "dataJogo": "19/12 13:00",
+        "contexto": ""
+      },
+      {
+        "id": "valencia-cf-vs-rcd-espanyol-de-barcelona",
+        "timeA": {
+          "nome": "Valencia CF",
+          "mediaGolsMarcadosCasa": 0.5,
+          "mediaGolsSofridosCasa": 1.88,
+          "ultimos5": [
+            "E",
+            "V",
+            "V",
+            "V",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 8
+        },
+        "timeB": {
+          "nome": "RCD Espanyol de Barcelona",
+          "mediaGolsMarcadosFora": 1.25,
+          "mediaGolsSofridosFora": 1.12,
+          "ultimos5": [
+            "E",
+            "D",
+            "V",
+            "V",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 8
+        },
+        "dataJogo": "19/12 15:15",
+        "contexto": ""
+      },
+      {
+        "id": "ca-osasuna-vs-villarreal-cf",
+        "timeA": {
+          "nome": "CA Osasuna",
+          "mediaGolsMarcadosCasa": 1.0,
+          "mediaGolsSofridosCasa": 0.5,
           "ultimos5": [
             "D",
             "D",
             "D",
+            "E",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 8
+        },
+        "timeB": {
+          "nome": "Villarreal CF",
+          "mediaGolsMarcadosFora": 1.62,
+          "mediaGolsSofridosFora": 1.5,
+          "ultimos5": [
+            "V",
+            "D",
+            "V",
+            "D",
+            "V"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 8
+        },
+        "dataJogo": "19/12 17:30",
+        "contexto": ""
+      },
+      {
+        "id": "fc-barcelona-vs-real-sociedad-de-fútbol",
+        "timeA": {
+          "nome": "FC Barcelona",
+          "mediaGolsMarcadosCasa": 3.67,
+          "mediaGolsSofridosCasa": 1.22,
+          "ultimos5": [
+            "V",
+            "V",
+            "V",
             "V",
             "V"
           ],
           "posicaoTabela": 0,
-          "jogosForaDeCasa": 7
+          "jogosEmCasa": 9
         },
-        "dataJogo": "12/12 20:00",
-        "contexto": ""
-      },
-      {
-        "id": "club-atlético-de-madrid-vs-valencia-cf",
-        "timeA": {
-          "nome": "Club Atlético de Madrid",
-          "mediaGolsMarcadosCasa": 2.43,
-          "mediaGolsSofridosCasa": 1.57,
+        "timeB": {
+          "nome": "Real Sociedad de Fútbol",
+          "mediaGolsMarcadosFora": 2.0,
+          "mediaGolsSofridosFora": 2.38,
           "ultimos5": [
             "V",
             "V",
-            "V",
+            "D",
+            "D",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 8
+        },
+        "dataJogo": "19/12 20:00",
+        "contexto": ""
+      },
+      {
+        "id": "rayo-vallecano-de-madrid-vs-málaga-cf",
+        "timeA": {
+          "nome": "Rayo Vallecano de Madrid",
+          "mediaGolsMarcadosCasa": 1.38,
+          "mediaGolsSofridosCasa": 1.75,
+          "ultimos5": [
+            "E",
+            "E",
+            "D",
             "V",
             "D"
           ],
           "posicaoTabela": 0,
-          "jogosEmCasa": 7
+          "jogosEmCasa": 8
         },
         "timeB": {
-          "nome": "Valencia CF",
-          "mediaGolsMarcadosFora": 1.29,
-          "mediaGolsSofridosFora": 0.86,
+          "nome": "Málaga CF",
+          "mediaGolsMarcadosFora": 0.5,
+          "mediaGolsSofridosFora": 2.25,
           "ultimos5": [
-            "V",
+            "D",
             "E",
-            "V",
-            "V",
-            "V"
+            "D",
+            "D",
+            "D"
           ],
           "posicaoTabela": 0,
-          "jogosForaDeCasa": 7
+          "jogosForaDeCasa": 8
         },
-        "dataJogo": "13/12 13:00",
+        "dataJogo": "20/12 13:00",
         "contexto": ""
       },
       {
-        "id": "rc-deportivo-la-coruña-vs-athletic-club",
+        "id": "rc-celta-de-vigo-vs-club-atlético-de-madrid",
         "timeA": {
-          "nome": "RC Deportivo La Coruña",
-          "mediaGolsMarcadosCasa": 1.29,
-          "mediaGolsSofridosCasa": 1.57,
-          "ultimos5": [
-            "D",
-            "D",
-            "E",
-            "D",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosEmCasa": 7
-        },
-        "timeB": {
-          "nome": "Athletic Club",
-          "mediaGolsMarcadosFora": 1.33,
-          "mediaGolsSofridosFora": 1.5,
-          "ultimos5": [
-            "V",
-            "E",
-            "D",
-            "E",
-            "V"
-          ],
-          "posicaoTabela": 0,
-          "jogosForaDeCasa": 6
-        },
-        "dataJogo": "13/12 15:15",
-        "contexto": ""
-      },
-      {
-        "id": "real-sociedad-de-fútbol-vs-getafe-cf",
-        "timeA": {
-          "nome": "Real Sociedad de Fútbol",
+          "nome": "RC Celta de Vigo",
           "mediaGolsMarcadosCasa": 1.25,
-          "mediaGolsSofridosCasa": 1.88,
+          "mediaGolsSofridosCasa": 1.0,
           "ultimos5": [
-            "V",
-            "V",
+            "E",
+            "E",
             "D",
             "D",
             "D"
@@ -1307,53 +1175,152 @@
           "jogosEmCasa": 8
         },
         "timeB": {
-          "nome": "Getafe CF",
-          "mediaGolsMarcadosFora": 0.0,
-          "mediaGolsSofridosFora": 2.0,
+          "nome": "Club Atlético de Madrid",
+          "mediaGolsMarcadosFora": 2.0,
+          "mediaGolsSofridosFora": 1.0,
           "ultimos5": [
-            "D",
-            "D",
-            "D",
-            "D",
-            "E"
+            "V",
+            "V",
+            "V",
+            "V",
+            "D"
           ],
           "posicaoTabela": 0,
-          "jogosForaDeCasa": 7
+          "jogosForaDeCasa": 9
         },
-        "dataJogo": "13/12 17:30",
+        "dataJogo": "20/12 15:15",
         "contexto": ""
       },
       {
-        "id": "real-madrid-cf-vs-ca-osasuna",
+        "id": "getafe-cf-vs-levante-ud",
         "timeA": {
-          "nome": "Real Madrid CF",
-          "mediaGolsMarcadosCasa": 2.86,
-          "mediaGolsSofridosCasa": 0.86,
+          "nome": "Getafe CF",
+          "mediaGolsMarcadosCasa": 1.0,
+          "mediaGolsSofridosCasa": 1.25,
           "ultimos5": [
-            "V",
-            "V",
-            "V",
-            "V",
-            "E"
+            "D",
+            "D",
+            "D",
+            "E",
+            "D"
           ],
           "posicaoTabela": 0,
-          "jogosEmCasa": 7
+          "jogosEmCasa": 8
         },
         "timeB": {
-          "nome": "CA Osasuna",
-          "mediaGolsMarcadosFora": 1.14,
-          "mediaGolsSofridosFora": 2.86,
+          "nome": "Levante UD",
+          "mediaGolsMarcadosFora": 0.5,
+          "mediaGolsSofridosFora": 1.38,
+          "ultimos5": [
+            "D",
+            "E",
+            "D",
+            "E",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 8
+        },
+        "dataJogo": "20/12 17:30",
+        "contexto": ""
+      },
+      {
+        "id": "deportivo-alavés-vs-elche-cf",
+        "timeA": {
+          "nome": "Deportivo Alavés",
+          "mediaGolsMarcadosCasa": 2.0,
+          "mediaGolsSofridosCasa": 1.12,
           "ultimos5": [
             "D",
             "D",
-            "D",
-            "D",
+            "E",
+            "V",
             "E"
           ],
           "posicaoTabela": 0,
-          "jogosForaDeCasa": 7
+          "jogosEmCasa": 8
         },
-        "dataJogo": "13/12 20:00",
+        "timeB": {
+          "nome": "Elche CF",
+          "mediaGolsMarcadosFora": 1.38,
+          "mediaGolsSofridosFora": 1.12,
+          "ultimos5": [
+            "V",
+            "E",
+            "V",
+            "E",
+            "D"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 8
+        },
+        "dataJogo": "20/12 17:30",
+        "contexto": ""
+      },
+      {
+        "id": "rc-deportivo-la-coruña-vs-real-madrid-cf",
+        "timeA": {
+          "nome": "RC Deportivo La Coruña",
+          "mediaGolsMarcadosCasa": 1.25,
+          "mediaGolsSofridosCasa": 1.5,
+          "ultimos5": [
+            "D",
+            "D",
+            "E",
+            "D",
+            "V"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 8
+        },
+        "timeB": {
+          "nome": "Real Madrid CF",
+          "mediaGolsMarcadosFora": 2.11,
+          "mediaGolsSofridosFora": 0.89,
+          "ultimos5": [
+            "V",
+            "V",
+            "V",
+            "V",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 9
+        },
+        "dataJogo": "20/12 20:00",
+        "contexto": ""
+      },
+      {
+        "id": "athletic-club-vs-real-betis-balompié",
+        "timeA": {
+          "nome": "Athletic Club",
+          "mediaGolsMarcadosCasa": 1.5,
+          "mediaGolsSofridosCasa": 0.88,
+          "ultimos5": [
+            "D",
+            "E",
+            "V",
+            "V",
+            "E"
+          ],
+          "posicaoTabela": 0,
+          "jogosEmCasa": 8
+        },
+        "timeB": {
+          "nome": "Real Betis Balompié",
+          "mediaGolsMarcadosFora": 1.88,
+          "mediaGolsSofridosFora": 1.62,
+          "ultimos5": [
+            "E",
+            "E",
+            "V",
+            "E",
+            "V"
+          ],
+          "posicaoTabela": 0,
+          "jogosForaDeCasa": 8
+        },
+        "dataJogo": "21/12 20:00",
         "contexto": ""
       }
     ]
@@ -1361,15 +1328,15 @@
   "FL1": {
     "competicao": "Ligue 1",
     "rodada": "Próximos jogos",
-    "ligaMediaGols": 2.96,
-    "atualizadoEm": "08/12/2026 00:19 UTC",
+    "ligaMediaGols": 2.92,
+    "atualizadoEm": "15/12/2026 08:18 UTC",
     "jogos": []
   },
   "CL": {
     "competicao": "Champions League",
     "rodada": "Próximos jogos",
     "ligaMediaGols": 2.55,
-    "atualizadoEm": "08/12/2026 00:19 UTC",
+    "atualizadoEm": "15/12/2026 08:18 UTC",
     "jogos": []
   }
 }
